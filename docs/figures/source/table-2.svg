@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="524" viewBox="0 0 700 524" font-family="-apple-system, Helvetica, Arial, sans-serif"><title>Four questions to keep apart</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#8a86a3"/></marker></defs><rect width="700" height="524" fill="#ffffff"/><text x="40" y="56" font-size="28" fill="#1c1a2e" text-anchor="start" font-weight="700">Four questions to keep apart</text>
+<text x="40" y="128" font-size="24" fill="#1c1a2e" text-anchor="start" font-weight="700">Which campaign</text>
+<text x="40" y="158" font-size="24" fill="#1c1a2e" text-anchor="start" font-weight="700">qualifies?</text>
+<rect x="300" y="90" width="360" height="86" rx="16" fill="#ecebfc" stroke="#5046db" stroke-width="2"/>
+<text x="480" y="141" font-size="24" fill="#2e2691" text-anchor="middle" font-weight="500">summer_sale</text>
+<text x="40" y="230" font-size="24" fill="#1c1a2e" text-anchor="start" font-weight="700">Which rules</text>
+<text x="40" y="260" font-size="24" fill="#1c1a2e" text-anchor="start" font-weight="700">are cached?</text>
+<rect x="300" y="192" width="360" height="86" rx="16" fill="#ecebfc" stroke="#5046db" stroke-width="2"/>
+<text x="480" y="228" font-size="24" fill="#2e2691" text-anchor="middle" font-weight="500">The validated</text>
+<text x="480" y="258" font-size="24" fill="#2e2691" text-anchor="middle" font-weight="500">June schedule</text>
+<text x="40" y="332" font-size="24" fill="#1c1a2e" text-anchor="start" font-weight="700">What did the</text>
+<text x="40" y="362" font-size="24" fill="#1c1a2e" text-anchor="start" font-weight="700">shopper request?</text>
+<rect x="300" y="294" width="360" height="86" rx="16" fill="#ecebfc" stroke="#5046db" stroke-width="2"/>
+<text x="480" y="330" font-size="24" fill="#2e2691" text-anchor="middle" font-weight="500">A change to summer_sale</text>
+<text x="480" y="360" font-size="24" fill="#2e2691" text-anchor="middle" font-weight="500">awaiting verification</text>
+<text x="40" y="434" font-size="24" fill="#1c1a2e" text-anchor="start" font-weight="700">What does the</text>
+<text x="40" y="464" font-size="24" fill="#1c1a2e" text-anchor="start" font-weight="700">platform report?</text>
+<rect x="300" y="396" width="360" height="86" rx="16" fill="#ecebfc" stroke="#5046db" stroke-width="2"/>
+<text x="480" y="432" font-size="24" fill="#2e2691" text-anchor="middle" font-weight="500">default, summer_sale</text>
+<text x="480" y="462" font-size="24" fill="#2e2691" text-anchor="middle" font-weight="500">or unknown</text></svg>

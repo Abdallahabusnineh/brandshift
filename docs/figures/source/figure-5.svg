@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="686" viewBox="0 0 700 686" font-family="-apple-system, Helvetica, Arial, sans-serif"><title>From the system splash to Flutter</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#8a86a3"/></marker></defs><rect width="700" height="686" fill="#ffffff"/><text x="40" y="56" font-size="28" fill="#1c1a2e" text-anchor="start" font-weight="700">From the system splash to Flutter</text>
+<text x="40" y="140.0" font-size="22" fill="#5d5a70" text-anchor="start" font-weight="600">System</text>
+<rect x="190" y="90" width="470" height="84" rx="16" fill="#eef0f3" stroke="#8d95a3" stroke-width="2"/>
+<text x="425.0" y="125.4" font-size="24" fill="#1c1a2e" text-anchor="middle" font-weight="600">Android system splash</text>
+<text x="425.0" y="155.4" font-size="24" fill="#1c1a2e" text-anchor="middle" font-weight="500">theme saved on the last run</text>
+<path d="M425 176V206" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<text x="40" y="258.0" font-size="22" fill="#5d5a70" text-anchor="start" font-weight="600">Native</text>
+<rect x="190" y="208" width="470" height="84" rx="16" fill="#e3f3ec" stroke="#087354" stroke-width="2"/>
+<text x="425.0" y="243.4" font-size="24" fill="#064d39" text-anchor="middle" font-weight="600">Activity window</text>
+<text x="425.0" y="273.4" font-size="24" fill="#064d39" text-anchor="middle" font-weight="500">cached campaign artwork</text>
+<path d="M425 294V324" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<text x="40" y="376.0" font-size="22" fill="#5d5a70" text-anchor="start" font-weight="600">Flutter</text>
+<rect x="190" y="326" width="470" height="84" rx="16" fill="#5046db" stroke="#5046db" stroke-width="2"/>
+<text x="425.0" y="361.4" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="600">First frame</text>
+<text x="425.0" y="391.4" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="500">same background color</text>
+<path d="M425 412V442" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<rect x="190" y="444" width="470" height="84" rx="16" fill="#5046db" stroke="#5046db" stroke-width="2"/>
+<text x="425.0" y="494.4" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="600">Flutter UI displayed</text>
+<path d="M425 530V560" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<text x="40" y="612.0" font-size="22" fill="#5d5a70" text-anchor="start" font-weight="600">Native</text>
+<rect x="190" y="562" width="470" height="84" rx="16" fill="#e3f3ec" stroke="#087354" stroke-width="2"/>
+<text x="425.0" y="597.4" font-size="24" fill="#064d39" text-anchor="middle" font-weight="600">Launch background released</text>
+<text x="425.0" y="627.4" font-size="24" fill="#064d39" text-anchor="middle" font-weight="500">the normal window returns</text></svg>

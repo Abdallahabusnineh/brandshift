@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="948" viewBox="0 0 700 948" font-family="-apple-system, Helvetica, Arial, sans-serif"><title>Changing the icon on Android</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#8a86a3"/></marker></defs><rect width="700" height="948" fill="#ffffff"/><text x="40" y="56" font-size="28" fill="#1c1a2e" text-anchor="start" font-weight="700">Changing the icon on Android</text>
+<path d="M110 150V884" stroke="#d5d3e0" stroke-width="2"/>
+<rect x="40" y="90" width="140" height="60" rx="16" fill="#eef0f3" stroke="#8d95a3" stroke-width="2"/>
+<text x="110.0" y="128.4" font-size="24" fill="#1c1a2e" text-anchor="middle" font-weight="600">Shopper</text>
+<path d="M270 150V884" stroke="#d5d3e0" stroke-width="2"/>
+<rect x="200" y="90" width="140" height="60" rx="16" fill="#5046db" stroke="#5046db" stroke-width="2"/>
+<text x="270.0" y="128.4" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="600">Flutter</text>
+<path d="M430 150V884" stroke="#d5d3e0" stroke-width="2"/>
+<rect x="360" y="90" width="140" height="60" rx="16" fill="#e3f3ec" stroke="#087354" stroke-width="2"/>
+<text x="430.0" y="128.4" font-size="24" fill="#064d39" text-anchor="middle" font-weight="600">Activity</text>
+<path d="M590 150V884" stroke="#d5d3e0" stroke-width="2"/>
+<rect x="520" y="90" width="140" height="60" rx="16" fill="#eef0f3" stroke="#8d95a3" stroke-width="2"/>
+<text x="590.0" y="128.4" font-size="24" fill="#1c1a2e" text-anchor="middle" font-weight="600">Android</text>
+<path d="M113 206H267" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<rect x="114.4" y="168" width="151.2" height="28" fill="#ffffff"/>
+<text x="190.0" y="190" font-size="22" fill="#1c1a2e" text-anchor="middle" font-weight="500">Accepts icon</text>
+<path d="M273 272H427" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<rect x="286.0" y="234" width="128.0" height="28" fill="#ffffff"/>
+<text x="350.0" y="256" font-size="22" fill="#1c1a2e" text-anchor="middle" font-weight="500">Request ID</text>
+<path d="M427 338H273" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)" stroke-dasharray="8 7"/>
+<rect x="309.2" y="300" width="81.6" height="28" fill="#ffffff"/>
+<text x="350.0" y="322" font-size="22" fill="#1c1a2e" text-anchor="middle" font-weight="500">Queued</text>
+<rect x="40" y="368" width="620" height="52" rx="16" fill="#eef0f3" stroke="#8d95a3" stroke-width="2"/>
+<text x="350.0" y="401.7" font-size="22" fill="#1c1a2e" text-anchor="middle" font-weight="600">The shopper leaves the app: onStop</text>
+<path d="M433 478H587" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<rect x="434.4" y="440" width="151.2" height="28" fill="#ffffff"/>
+<text x="510.0" y="462" font-size="22" fill="#1c1a2e" text-anchor="middle" font-weight="500">Switch alias</text>
+<path d="M587 544H433" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)" stroke-dasharray="8 7"/>
+<rect x="434.4" y="506" width="151.2" height="28" fill="#ffffff"/>
+<text x="510.0" y="528" font-size="22" fill="#1c1a2e" text-anchor="middle" font-weight="500">Read aliases</text>
+<rect x="280.0" y="574" width="300" height="52" rx="16" fill="#fff0ea" stroke="#e0592a" stroke-width="2"/>
+<text x="430.0" y="607.7" font-size="22" fill="#8a2f10" text-anchor="middle" font-weight="600">Close the old task</text>
+<rect x="40" y="656" width="620" height="52" rx="16" fill="#eef0f3" stroke="#8d95a3" stroke-width="2"/>
+<text x="350.0" y="689.7" font-size="22" fill="#1c1a2e" text-anchor="middle" font-weight="600">Resume or next launch</text>
+<path d="M273 766H427" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<rect x="280.2" y="728" width="139.6" height="28" fill="#ffffff"/>
+<text x="350.0" y="750" font-size="22" fill="#1c1a2e" text-anchor="middle" font-weight="500">Which icon?</text>
+<path d="M427 832H273" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)" stroke-dasharray="8 7"/>
+<rect x="274.4" y="794" width="151.2" height="28" fill="#ffffff"/>
+<text x="350.0" y="816" font-size="22" fill="#1c1a2e" text-anchor="middle" font-weight="500">Active alias</text>
+<rect x="120" y="864" width="300" height="52" rx="16" fill="#ecebfc" stroke="#5046db" stroke-width="2"/>
+<text x="270.0" y="897.7" font-size="22" fill="#2e2691" text-anchor="middle" font-weight="600">Verified, or offer a retry</text></svg>

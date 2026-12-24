@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="764" viewBox="0 0 700 764" font-family="-apple-system, Helvetica, Arial, sans-serif"><title>One set of rules, two readers</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#8a86a3"/></marker></defs><rect width="700" height="764" fill="#ffffff"/><text x="40" y="56" font-size="28" fill="#1c1a2e" text-anchor="start" font-weight="700">One set of rules, two readers</text>
+<rect x="150" y="90" width="400" height="70" rx="16" fill="#ecebfc" stroke="#5046db" stroke-width="2"/>
+<text x="350.0" y="133.4" font-size="24" fill="#2e2691" text-anchor="middle" font-weight="600">Home screen sync</text>
+<rect x="150" y="196" width="400" height="70" rx="16" fill="#ecebfc" stroke="#5046db" stroke-width="2"/>
+<text x="350.0" y="239.4" font-size="24" fill="#2e2691" text-anchor="middle" font-weight="600">Validate before saving</text>
+<rect x="150" y="302" width="400" height="70" rx="16" fill="#ecebfc" stroke="#5046db" stroke-width="2"/>
+<text x="350.0" y="345.4" font-size="24" fill="#2e2691" text-anchor="middle" font-weight="600">Cached rules with expiry</text>
+<path d="M350 162V194" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<path d="M350 268V300" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<path d="M260 374V400Q260 412 248 412H200Q188 412 188 424V452" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<path d="M440 374V400Q440 412 452 412H500Q512 412 512 424V452" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<text x="60" y="440" font-size="22" fill="#5d5a70" text-anchor="start" font-weight="600">Flutter</text>
+<text x="640" y="440" font-size="22" fill="#5d5a70" text-anchor="end" font-weight="600">Android</text>
+<rect x="40" y="454" width="296" height="90" rx="16" fill="#5046db" stroke="#5046db" stroke-width="2"/>
+<text x="188.0" y="492.4" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="600">Dart resolves</text>
+<text x="188.0" y="522.4" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="500">the current time</text>
+<rect x="364" y="454" width="296" height="90" rx="16" fill="#e3f3ec" stroke="#087354" stroke-width="2"/>
+<text x="512.0" y="492.4" font-size="24" fill="#064d39" text-anchor="middle" font-weight="600">Resolve every start</text>
+<text x="512.0" y="522.4" font-size="24" fill="#064d39" text-anchor="middle" font-weight="500">and end boundary</text>
+<rect x="364" y="576" width="296" height="70" rx="16" fill="#e3f3ec" stroke="#087354" stroke-width="2"/>
+<text x="512.0" y="619.4" font-size="24" fill="#064d39" text-anchor="middle" font-weight="600">Save only the changes</text>
+<rect x="364" y="678" width="296" height="70" rx="16" fill="#e3f3ec" stroke="#087354" stroke-width="2"/>
+<text x="512.0" y="721.4" font-size="24" fill="#064d39" text-anchor="middle" font-weight="600">Latest step at launch</text>
+<path d="M512 546V574" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<path d="M512 648V676" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="812" viewBox="0 0 700 812" font-family="-apple-system, Helvetica, Arial, sans-serif"><title>Choosing one campaign</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#8a86a3"/></marker></defs><rect width="700" height="812" fill="#ffffff"/><text x="40" y="56" font-size="28" fill="#1c1a2e" text-anchor="start" font-weight="700">Choosing one campaign</text>
+<rect x="40" y="90" width="400" height="70" rx="16" fill="#ecebfc" stroke="#5046db" stroke-width="2"/>
+<text x="240.0" y="133.4" font-size="24" fill="#2e2691" text-anchor="middle" font-weight="600">Validated payload</text>
+<rect x="40" y="200" width="400" height="84" rx="16" fill="#ffffff" stroke="#8a86a3" stroke-width="2"/>
+<text x="240.0" y="235.4" font-size="24" fill="#1c1a2e" text-anchor="middle" font-weight="600">Can the rules be used?</text>
+<text x="240.0" y="265.4" font-size="24" fill="#1c1a2e" text-anchor="middle" font-weight="500">switched on, cache not expired</text>
+<rect x="40" y="324" width="400" height="144" rx="16" fill="#ecebfc" stroke="#5046db" stroke-width="2"/>
+<text x="240.0" y="359.4" font-size="24" fill="#2e2691" text-anchor="middle" font-weight="600">Keep campaigns that match</text>
+<text x="240.0" y="389.4" font-size="24" fill="#2e2691" text-anchor="middle" font-weight="500">known ID and market</text>
+<text x="240.0" y="419.4" font-size="24" fill="#2e2691" text-anchor="middle" font-weight="500">current time</text>
+<text x="240.0" y="449.4" font-size="24" fill="#2e2691" text-anchor="middle" font-weight="500">minimum app version</text>
+<rect x="40" y="508" width="400" height="70" rx="16" fill="#ffffff" stroke="#8a86a3" stroke-width="2"/>
+<text x="240.0" y="551.4" font-size="24" fill="#1c1a2e" text-anchor="middle" font-weight="600">Any matches?</text>
+<rect x="40" y="634" width="400" height="144" rx="16" fill="#5046db" stroke="#5046db" stroke-width="2"/>
+<text x="240.0" y="669.4" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="600">Pick the winner</text>
+<text x="240.0" y="699.4" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="500">1. highest priority</text>
+<text x="240.0" y="729.4" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="500">2. specific market over global</text>
+<text x="240.0" y="759.4" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="500">3. ID in A to Z order</text>
+<rect x="520" y="340" width="140" height="112" rx="16" fill="#fff0ea" stroke="#e0592a" stroke-width="2"/>
+<text x="590.0" y="389.4" font-size="24" fill="#8a2f10" text-anchor="middle" font-weight="600">Default</text>
+<text x="590.0" y="419.4" font-size="24" fill="#8a2f10" text-anchor="middle" font-weight="500">branding</text>
+<path d="M240 162V198" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<path d="M240 286V322" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<path d="M240 470V506" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<path d="M240 580V632" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<path d="M442 242H590V338" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<path d="M442 543H590V454" fill="none" stroke="#8a86a3" stroke-width="3" marker-end="url(#a)"/>
+<text x="512" y="230" font-size="22" fill="#5d5a70" text-anchor="middle" font-weight="600">No</text>
+<text x="512" y="531" font-size="22" fill="#5d5a70" text-anchor="middle" font-weight="600">No</text>
+<text x="262" y="314" font-size="22" fill="#5d5a70" text-anchor="start" font-weight="600">Yes</text>
+<text x="262" y="614" font-size="22" fill="#5d5a70" text-anchor="start" font-weight="600">Yes</text></svg>
