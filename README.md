@@ -6,7 +6,7 @@
 - Launcher icons change only after the user agrees, and each change is checked against what the platform reports.
 - On Android 12 and later the system splash follows the campaign too, so the launch keeps one color from the first frame.
 
-<img src="docs/brandshift.gif" width="480" alt="Screen recording from an Android emulator. The BrandShift launcher icon and splash screen change for Jordan, the UAE, Saudi Arabia, Eid and Black Friday, then return to the original.">
+<img src="docs/brandshift.gif" width="480" alt="Screen recording from an Android emulator. The BrandShift launcher icon and splash screen change for Jordan, the UAE, Saudi Arabia (with airplane mode on), Eid and Black Friday, then return to the original.">
 
 [Read the article and five diagrams](ARTICLE.md) · [Review notes](REVIEW.md) · [Campaign JSON](assets/config) · [Automated tests](test)
 
