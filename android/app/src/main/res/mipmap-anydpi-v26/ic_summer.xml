@@ -1,0 +1,4 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/brand_summer_sale"/>
+    <foreground><inset android:drawable="@drawable/art_summer_sale" android:inset="10%"/></foreground>
+</adaptive-icon>

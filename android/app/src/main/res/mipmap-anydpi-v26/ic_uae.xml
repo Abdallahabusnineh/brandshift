@@ -1,0 +1,4 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/brand_uae"/>
+    <foreground><inset android:drawable="@drawable/art_uae" android:inset="10%"/></foreground>
+</adaptive-icon>

@@ -1,0 +1,12 @@
+<resources>
+    <!-- Keep in sync with Campaign.color in lib/campaign.dart. -->
+    <color name="brand_default">#5046db</color>
+    <color name="brand_saudi">#006844</color>
+    <color name="brand_uae">#152033</color>
+    <color name="brand_jordan">#087354</color>
+    <color name="brand_summer_sale">#ff713e</color>
+    <color name="brand_anniversary">#592467</color>
+    <color name="brand_ramadan">#152657</color>
+    <color name="brand_eid">#96376b</color>
+    <color name="brand_black_friday">#16141f</color>
+</resources>
