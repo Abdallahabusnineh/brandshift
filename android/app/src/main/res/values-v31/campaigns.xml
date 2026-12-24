@@ -1,0 +1,47 @@
+<resources>
+    <style name="LaunchTheme.default" parent="LaunchTheme">
+        <item name="android:windowBackground">@drawable/launch_default</item>
+        <item name="android:windowSplashScreenBackground">@color/brand_default</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_default</item>
+    </style>
+    <style name="LaunchTheme.saudi" parent="LaunchTheme">
+        <item name="android:windowBackground">@drawable/launch_saudi</item>
+        <item name="android:windowSplashScreenBackground">@color/brand_saudi</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_saudi</item>
+    </style>
+    <style name="LaunchTheme.uae" parent="LaunchTheme">
+        <item name="android:windowBackground">@drawable/launch_uae</item>
+        <item name="android:windowSplashScreenBackground">@color/brand_uae</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_uae</item>
+    </style>
+    <style name="LaunchTheme.jordan" parent="LaunchTheme">
+        <item name="android:windowBackground">@drawable/launch_jordan</item>
+        <item name="android:windowSplashScreenBackground">@color/brand_jordan</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_jordan</item>
+    </style>
+    <style name="LaunchTheme.summer_sale" parent="LaunchTheme">
+        <item name="android:windowBackground">@drawable/launch_summer_sale</item>
+        <item name="android:windowSplashScreenBackground">@color/brand_summer_sale</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_summer_sale</item>
+    </style>
+    <style name="LaunchTheme.anniversary" parent="LaunchTheme">
+        <item name="android:windowBackground">@drawable/launch_anniversary</item>
+        <item name="android:windowSplashScreenBackground">@color/brand_anniversary</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_anniversary</item>
+    </style>
+    <style name="LaunchTheme.ramadan" parent="LaunchTheme">
+        <item name="android:windowBackground">@drawable/launch_ramadan</item>
+        <item name="android:windowSplashScreenBackground">@color/brand_ramadan</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_ramadan</item>
+    </style>
+    <style name="LaunchTheme.eid" parent="LaunchTheme">
+        <item name="android:windowBackground">@drawable/launch_eid</item>
+        <item name="android:windowSplashScreenBackground">@color/brand_eid</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_eid</item>
+    </style>
+    <style name="LaunchTheme.black_friday" parent="LaunchTheme">
+        <item name="android:windowBackground">@drawable/launch_black_friday</item>
+        <item name="android:windowSplashScreenBackground">@color/brand_black_friday</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_black_friday</item>
+    </style>
+</resources>

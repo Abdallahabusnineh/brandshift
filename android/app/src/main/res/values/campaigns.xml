@@ -1,0 +1,11 @@
+<resources>
+    <style name="LaunchTheme.default" parent="LaunchTheme"><item name="android:windowBackground">@drawable/launch_default</item></style>
+    <style name="LaunchTheme.jordan" parent="LaunchTheme"><item name="android:windowBackground">@drawable/launch_jordan</item></style>
+    <style name="LaunchTheme.saudi" parent="LaunchTheme"><item name="android:windowBackground">@drawable/launch_saudi</item></style>
+    <style name="LaunchTheme.uae" parent="LaunchTheme"><item name="android:windowBackground">@drawable/launch_uae</item></style>
+    <style name="LaunchTheme.ramadan" parent="LaunchTheme"><item name="android:windowBackground">@drawable/launch_ramadan</item></style>
+    <style name="LaunchTheme.eid" parent="LaunchTheme"><item name="android:windowBackground">@drawable/launch_eid</item></style>
+    <style name="LaunchTheme.black_friday" parent="LaunchTheme"><item name="android:windowBackground">@drawable/launch_black_friday</item></style>
+    <style name="LaunchTheme.summer_sale" parent="LaunchTheme"><item name="android:windowBackground">@drawable/launch_summer_sale</item></style>
+    <style name="LaunchTheme.anniversary" parent="LaunchTheme"><item name="android:windowBackground">@drawable/launch_anniversary</item></style>
+</resources>
