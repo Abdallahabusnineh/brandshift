@@ -8,7 +8,9 @@
 
 <img src="docs/brandshift.gif" width="480" alt="Screen recording from an Android emulator. The BrandShift launcher icon and splash screen change for Jordan, the UAE, Saudi Arabia (with airplane mode on), Eid and Black Friday, then return to the original.">
 
-[Read the article and five diagrams](ARTICLE.md) · [Review notes](REVIEW.md) · [Campaign JSON](assets/config) · [Automated tests](test)
+**[Read the full story on Medium](https://medium.com/@abusninehabdallah/one-app-many-identities-building-a-server-driven-branding-system-in-flutter-adefcd4b7e17)**
+
+[Short article and five diagrams](ARTICLE.md) · [Review notes](REVIEW.md) · [Campaign JSON](assets/config) · [Automated tests](test)
 
 This repository is an offline companion to *One App, Many Identities*. It runs the multi-campaign design and user-choice flow described as extensions in the article. The server is simulated. All icons, splash artwork and configuration fixtures ship in the app. No Firebase project, account, network fetch or API key is required.
 
