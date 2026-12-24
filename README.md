@@ -74,7 +74,7 @@ The holiday fixtures use wide illustrative windows so they can be tried any day.
 
 ## Verified so far
 
-Checked on an Android 15 emulator (release build) and an iOS 27 simulator (debug build): icon changes, reopening within about a second of a switch, interrupted requests, deep link, light and dark cold starts on Android, and the launch transition on iOS. Physical devices and Android 12 and earlier have not been tested.
+Checked on an Android 15 emulator (release build) and an iOS 27 simulator (debug build): icon changes, reopening within about a second of a switch, interrupted requests, deep link, light and dark cold starts on Android, and the launch transition on iOS. Also tested on physical devices. Android 12 and earlier has not been checked separately.
 
 ## Local template exercise
 
