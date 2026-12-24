@@ -93,7 +93,7 @@ class _IconDemoState extends State<IconDemo> with WidgetsBindingObserver {
   String? get country => service.country;
   String get scenario => service.cache?.scenario ?? 'saudi';
   String current = 'unknown';
-  String? pending, failed, error;
+  String? pending, failed, kept, error;
   List<String> decisions = [];
   bool busy = true, ready = false;
   Timer? timer;
@@ -154,6 +154,9 @@ class _IconDemoState extends State<IconDemo> with WidgetsBindingObserver {
 
   Future<void> reconcile() async {
     current = await service.current();
+    // An eligible campaign clears an old "keep" answer, so its next end asks again.
+    if (current == service.selected.id) await service.prefs.remove('kept');
+    kept = await service.prefs.getString('kept');
     pending = null;
     if (service.android) {
       try {
@@ -209,6 +212,7 @@ class _IconDemoState extends State<IconDemo> with WidgetsBindingObserver {
       return;
     }
     final id = c?.id ?? 'default';
+    await service.prefs.remove('kept');
     await service.prefs.setString('requested', id);
     try {
       await service.applyIcon(id);
@@ -243,6 +247,15 @@ class _IconDemoState extends State<IconDemo> with WidgetsBindingObserver {
         failed != c.id &&
         current != "unknown" &&
         c.shouldOffer(current, decisions);
+    // The icon outlived its campaign. It only changes if the user agrees.
+    final ended =
+        !offer &&
+        pending == null &&
+        failed == null &&
+        current != 'unknown' &&
+        current != 'default' &&
+        current != c.id &&
+        current != kept;
     const heading = TextStyle(
       fontSize: 21,
       fontWeight: FontWeight.bold,
@@ -346,7 +359,9 @@ class _IconDemoState extends State<IconDemo> with WidgetsBindingObserver {
                             onPressed: () => run(refresh),
                             child: const Text('Check platform state'),
                           ),
-                        if (pending == null && current != 'default') ...[
+                        if (pending == null &&
+                            !ended &&
+                            current != 'default') ...[
                           gap,
                           OutlinedButton(
                             onPressed: () => run(() => apply(null)),
@@ -397,6 +412,34 @@ class _IconDemoState extends State<IconDemo> with WidgetsBindingObserver {
                           TextButton(
                             onPressed: () => run(() => remember(c)),
                             child: const Text('No thanks'),
+                          ),
+                        ])
+                      else if (ended)
+                        panel([
+                          Center(child: icon(Campaign.primary.icon, 116)),
+                          gap,
+                          const Text(
+                            'Back to the original icon?',
+                            textAlign: TextAlign.center,
+                            style: heading,
+                          ),
+                          const SizedBox(height: 8),
+                          Text(
+                            '${Campaign.registry[current]!.title} is not active '
+                            'for ${countries[country] ?? 'your country'} right now.',
+                            textAlign: TextAlign.center,
+                          ),
+                          gap,
+                          FilledButton(
+                            onPressed: () => run(() => apply(null)),
+                            child: const Text('Restore original icon'),
+                          ),
+                          TextButton(
+                            onPressed: () => run(() async {
+                              await service.prefs.setString('kept', current);
+                              kept = current;
+                            }),
+                            child: const Text('Keep this icon'),
                           ),
                         ])
                       else
